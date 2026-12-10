@@ -1,0 +1,20 @@
+{
+  "fetched_at": "2026-12-11",
+  "paths": 529,
+  "operations": 657,
+  "unauthenticated_operations": 139,
+  "spec_version": "3.1.0",
+  "info": {
+    "title": "Naive Managed Agents API",
+    "version": "2026-12-01"
+  },
+  "operations_by_method": {
+    "post": 287,
+    "get": 272,
+    "head": 2,
+    "patch": 37,
+    "delete": 47,
+    "put": 12
+  },
+  "note": "operations counted over get/post/put/patch/delete/head/options/trace; 139 of them carry security:[]"
+}
